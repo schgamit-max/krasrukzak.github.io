@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO мета теги как мы обсуждали ранее -->
+    <title>Аренда туристического оборудования в Красноярске | Палатки, байдарки, сапборды</title>
+    <meta name="description" content="Минимальные цены. Аренда палаток, рюкзаков, спальников, байдарок, сапбордов, лодок ПВХ и мебели для кемпинга в Красноярске. Бонус при каждой аренде.">
+    <meta name="keywords" content="аренда, прокат, туристического оборудования, палатки, рюкзаки, спальники, байдарки, сапборды, лодки пвх, моторы, кемпинг, пикник, красноярск">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #202124;
+            line-height: 1.6;
+        }
+
+        /* Фиксированная шапка всегда видна при прокрутке */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: #0f6bff;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .company-name {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .contacts-header {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: end;
+        }
+
+        .phone {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .telegram-btn {
+            background-color: #2aabee;
+            color: white;
+            padding: 0.7rem 1.6rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s;
+            white-space: nowrap;
+            display: inline-block;
+        }
+
+        .telegram-btn:hover {
+            background-color: #229edc;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            color: #202124;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: #5f6368;
+        }
+
+        .quick-nav {
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .quick-nav a {
+            background-color: white;
+            padding: 0.6rem 1rem;
+            border-radius: 24px;
+            text-decoration: none;
+            color: #0f6bff;
+            border: 1px solid #dadce0;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .quick-nav a:hover {
+            background-color: #0f6bff;
+            color: white;
+        }
+
+        section {
+            background-color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            scroll-margin-top: 100px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #202124;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #0f6bff;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin: 1.5rem 0 1rem 0;
+            color: #202124;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .highlight-box {
+            background-color: #e8f0fe;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #0f6bff;
+        }
+
+        .warning-box {
+            background-color: #fff3cd;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #ffc107;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            display: block;
+            overflow-x: auto;
+        }
+
+        table th, table td {
+            border: 1px solid #dadce0;
+            padding: 0.8rem;
+            text-align: center;
+        }
+
+        table th {
+            background-color: #f1f3f4;
+            font-weight: 600;
+        }
+
+        table tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        td.conditions {
+            text-align: left;
+            font-size: 0.85rem;
+            min-width: 200px;
+        }
+
+        .photo-gallery {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin: 1.5rem 0;
+            justify-content: center;
+        }
+
+        .photo-item {
+            flex: 1 1 250px;
+            max-width: 300px;
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .photo-caption {
+            font-size: 0.9rem;
+            text-align: center;
+            margin-top: 0.5rem;
+            color: #5f6368;
+        }
+
+        .location {
+            font-size: 1.1rem;
+            font-weight: 500;
+            text-align: center;
+            margin: 1rem 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #202124;
+            color: white;
+        }
+
+        footer a {
+            color: #8ab4f8;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Адаптация под мобильные телефоны */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+
+            .contacts-header {
+                justify-content: center;
+            }
+
+            main {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            section {
+                padding: 1.2rem;
+            }
+
+            table {
+                font-size: 0.8rem;
+            }
+
+            table th, table td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="company-name">
+            Аренда оборудования в Красноярске
+        </div>
+        <div class="contacts-header">
+            <div class="phone">📞 8 902 927 55 01</div>
+            <a href="https://t.me/krasrukzak1" target="_blank" class="telegram-btn">Написать в Телеграм</a>
+        </div>
+    </header>
+
+    <main>
+        <h1>Аренда туристического и водного оборудования в Красноярске</h1>
+        <p class="intro">
+            Мы предоставляем в аренду всё необходимое для кемпинга, походов и сплавов по минимальным ценам. 
+            При любой аренде основного оборудования вы получаете один бонусный предмет бесплатно.
+        </p>
+
+        <div class="quick-nav">
+            <a href="#water">🚤 Водное оборудование</a>
+            <a href="#tents">⛺ Палатки и спальники</a>
+            <a href="#backpacks">🎒 Рюкзаки</a>
+            <a href="#furniture">🪑 Столы и стулья</a>
+            <a href="#camping">⚡ Длительный кемпинг</a>
+            <a href="#conditions">📋 Условия аренды</a>
+            <a href="#location">📍 Как нас найти</a>
+        </div>
+
+        <section id="water">
+            <h2>🚤 Водное оборудование</h2>
+            
+            <div class="highlight-box">
+                💡 <strong>В комплекте со всей водной техникой предоставляется бесплатно:</strong> спасательные жилеты по количеству мест, весла, ножной насос, ремкомплект, гермомешок.
+            </div>
+
+            <div class="warning-box">
+                ⚠️ Условия: при возврате грязного оборудования взимается дополнительная оплата в размере 600 рублей за мойку.<br>
+                🛶 Важно: все лодки для сплава которые мы предоставляем рассчитаны на компанию 3-4 человека, не предназначены для больших групповых сплавов.
+            </div>
+
+            <!-- Галерея фотографий. Замените ссылки на ваши файлы после загрузки -->
+            <div class="photo-gallery">
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/300x200/eeeeee/999999?text=Байдарка" alt="аренда байдарки Мерман в Красноярске">
+                    <div class="photo-caption">Байдарки Мерман и Вольный ветер</div>
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/300x200/eeeeee/999999?text=Сапборд" alt="аренда сапборда для катания по Енисею">
+                    <div class="photo-caption">Сапборды всех популярных моделей</div>
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/300x200/eeeeee/999999?text=Лодка+мотор" alt="аренда лодки ПВХ с электромотором или бензиновым мотором">
+                    <div class="photo-caption">Лодки ПВХ и моторы</div>
+                </div>
+            </div>
+
+            <table>
+                <tr>
+                    <th>Наименование</th>
+                    <th>Бренды</th>
+                    <th>1д</th>
+                    <th>2д</th>
+                    <th>3д</th>
+                    <th>4д</th>
+                    <th>5д</th>
+                    <th>10д</th>
+                    <th>Варианты залога</th>
+                </tr>
+                <tr>
+                    <td>Байдарка 2 местная</td>
+                    <td>Мерман 430 см</td>
+                    <td>1300</td>
+                    <td>2300</td>
+                    <td>3300</td>
+                    <td>4300</td>
+                    <td>5300</td>
+                    <td>10300</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 25 тр</td>
+                </tr>
+                <tr>
+                    <td>Байдарка 3 местная</td>
+                    <td>Мерман 470 см</td>
+                    <td>1600</td>
+                    <td>3000</td>
+                    <td>4500</td>
+                    <td>6000</td>
+                    <td>7500</td>
+                    <td>13000</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 25 тр</td>
+                </tr>
+                <tr>
+                    <td>Байдарка 3 местная</td>
+                    <td>Вольный ветер 540</td>
+                    <td>2100</td>
+                    <td>3500</td>
+                    <td>5000</td>
+                    <td>6500</td>
+                    <td>8000</td>
+                    <td>15500</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 25 тр</td>
+                </tr>
+                <tr>
+                    <td>Пакрафт 260 см</td>
+                    <td>Bulitaraft, Тайм триал</td>
+                    <td>1100</td>
+                    <td>2100</td>
+                    <td>3100</td>
+                    <td>3900</td>
+                    <td>4700</td>
+                    <td>8600</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 10 тр</td>
+                </tr>
+                <tr>
+                    <td>Сапборд</td>
+                    <td>Ozero, JS, Redwood Paddle, Jobe, Aztron</td>
+                    <td>800</td>
+                    <td>1500</td>
+                    <td>2100</td>
+                    <td>2700</td>
+                    <td>3300</td>
+                    <td>6300</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 10 тр</td>
+                </tr>
+                <tr>
+                    <td>Лодка ПВХ до 260 см</td>
+                    <td>Легион 300, Шкипер 280, Караван</td>
+                    <td>800</td>
+                    <td>1500</td>
+                    <td>2000</td>
+                    <td>2500</td>
+                    <td>3000</td>
+                    <td>5500</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 10 тр</td>
+                </tr>
+                <tr>
+                    <td>Лодка ПВХ до 300 см</td>
+                    <td>Urex 380</td>
+                    <td>1800</td>
+                    <td>3300</td>
+                    <td>4300</td>
+                    <td>5300</td>
+                    <td>6300</td>
+                    <td>11000</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 15 тр</td>
+                </tr>
+                <tr>
+                    <td>Электромотор 65LBS + АКБ 120А/ч</td>
+                    <td>Haswing</td>
+                    <td>1000</td>
+                    <td>2000</td>
+                    <td>3000</td>
+                    <td>4000</td>
+                    <td>6500</td>
+                    <td>11500</td>
+                    <td class="conditions">1) Документы + залог 5 тр<br>2) Залог 20 тр</td>
+                </tr>
+                <tr>
+                    <td>Бензиновые моторы 2.6 л.с.</td>
+                    <td>Toyama</td>
+                    <td>укажите вашу цену</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td class="conditions">1) Документы + залог 5 тр<br>2) Залог 20 тр</td>
+                </tr>
+                <tr>
+                    <td>Аккумуляторы АКБ 60-120 Ач</td>
+                    <td>Liitokalla, Romoss</td>
+                    <td>в комплекте с мотором</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td class="conditions">соответствует условиям мотора</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="tents">
+            <h2>⛺ Палатки и спальники</h2>
+
+            <p>В наличии палатки на 2 до 8 человек популярных брендов Outventure, Tatonka, Deuter и других производителей.</p>
+
+            <div class="photo-gallery">
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/300x200/eeeeee/999999?text=Палатка" alt="аренда палатки для кемпинга">
+                    <div class="photo-caption">Палатки разной вместимости</div>
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/300x200/eeeeee/999999?text=Спальники" alt="аренда спальников летних и всесезонных">
+                    <div class="photo-caption">Спальники летние и демисезонные</div>
+                </div>
+            </div>
+
+            <table>
+                <tr>
+                    <th>Наименование</th>
+                    <th>Бренды</th>
+                    <th>1д</th>
+                    <th>2д</th>
+                    <th>3д</th>
+                    <th>4д</th>
+                    <th>5д</th>
+                    <th>10д</th>
+                    <th>Бонус</th>
+                    <th>Залог</th>
+                </tr>
+                <tr>
+                    <td>Тент шатер Lounge</td>
+                    <td>Outventure</td>
+                    <td>500</td>
+                    <td>950</td>
+                    <td>1200</td>
+                    <td>1500</td>
+                    <td>1800</td>
+                    <td>3200</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 1тр<br>2) 7тр</td>
+                </tr>
+                <tr>
+                    <td>Палатка 2-3 местная</td>
+                    <td>-</td>
+                    <td>350</td>
+                    <td>600</td>
+                    <td>750</td>
+                    <td>850</td>
+                    <td>950</td>
+                    <td>1450</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 1тр<br>2) 4тр</td>
+                </tr>
+                <tr>
+                    <td>Палатка 3 местная увеличенная</td>
+                    <td>-</td>
+                    <td>450</td>
+                    <td>700</td>
+                    <td>900</td>
+                    <td>1000</td>
+                    <td>1100</td>
+                    <td>1600</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 1тр<br>2) 4тр</td>
+                </tr>
+                <tr>
+                    <td>Палатка 4-5-6 местная</td>
+                    <td>-</td>
+                    <td>700</td>
+                    <td>1200</td>
+                    <td>1600</td>
+                    <td>2000</td>
+                    <td>2400</td>
+                    <td>4400</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 1тр<br>2) 4тр</td>
+                </tr>
+                <tr>
+                    <td>Спальник Летний Комфорт</td>
+                    <td>Outventure, Forclaz</td>
+                    <td>150</td>
+                    <td>250</td>
+                    <td>300</td>
+                    <td>350</td>
+                    <td>400</td>
+                    <td>650</td>
+                    <td>❌ нет</td>
+                    <td class="conditions">1) Док + 1тр<br>2) 2тр</td>
+                </tr>
+                <tr>
+                    <td>Спальник Осень-Весна</td>
+                    <td>Nova Tour, Карелия, Норфин</td>
+                    <td>250</td>
+                    <td>450</td>
+                    <td>550</td>
+                    <td>600</td>
+                    <td>650</td>
+                    <td>900</td>
+                    <td>❌ нет</td>
+                    <td class="conditions">1) Док + 1тр<br>2) 3тр</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="backpacks">
+            <h2>🎒 Рюкзаки туристические 40-115 литров и детские переноски</h2>
+            
+            <p>В наличии рюкзаки премиум, популярные и бюджетные модели объемом от 40 до 115 литров. Бренды: Tatonka, Deuter, Nisus, Nova Tour, Polar и другие.</p>
+
+            <table>
+                <tr>
+                    <th>Наименование</th>
+                    <th>Бренды</th>
+                    <th>Объем</th>
+                    <th>1д</th>
+                    <th>2д</th>
+                    <th>3д</th>
+                    <th>10д</th>
+                    <th>Бонус</th>
+                    <th>Залог</th>
+                </tr>
+                <tr>
+                    <td>Рюкзаки PRO премиум</td>
+                    <td>Tatonka, Dunn, Belmore</td>
+                    <td>70, 80+</td>
+                    <td>500</td>
+                    <td>900</td>
+                    <td>1200</td>
+                    <td>2800</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 2тр<br>2) 10тр</td>
+                </tr>
+                <tr>
+                    <td>Рюкзаки Хит популярные модели</td>
+                    <td>Nova tour, Nisus, Polar</td>
+                    <td>65-115 л</td>
+                    <td>400</td>
+                    <td>750</td>
+                    <td>950</td>
+                    <td>2100</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 2тр<br>2) 7тр</td>
+                </tr>
+                <tr>
+                    <td>Рюкзаки супер бюджет</td>
+                    <td>локалион, сплав, outventure, каньйон</td>
+                    <td>все объемы</td>
+                    <td>250</td>
+                    <td>450</td>
+                    <td>600</td>
+                    <td>1150</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 2тр<br>2) 3тр</td>
+                </tr>
+                <tr>
+                    <td>Детская туристическая переноска</td>
+                    <td>Vaude</td>
+                    <td>-</td>
+                    <td>250</td>
+                    <td>500</td>
+                    <td>750</td>
+                    <td>1900</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 2тр<br>2) 7тр</td>
+                </tr>
+                <tr>
+                    <td>Детская переноска премиум</td>
+                    <td>Deuter</td>
+                    <td>-</td>
+                    <td>400</td>
+                    <td>700</td>
+                    <td>1000</td>
+                    <td>2500</td>
+                    <td>✅ 1 бонусная позиция</td>
+                    <td class="conditions">1) Док + 3тр<br>2) 15тр</td>
+                </tr>
+            </table>
+
+            <h3>🎁 Бонусная программа</h3>
+            <p>При аренде любой основной позиции (палатка, рюкзак, байдарка, лодка ПВХ, сапборд, тент шатер) вы получаете в аренду бесплатно 1 позицию на выбор:</p>
+            <p>туристический коврик, треккинговые палки, горелка, туристическая плитка, Bluetooth колонка, дождевик, гермомешок, походный или треккинговый фонарь.</p>
+        </section>
+
+        <section id="furniture">
+            <h2>🪑 Столы, стулья и кресла для кемпинга и пикника</h2>
+
+            <table>
+                <tr>
+                    <th>Наименование оборудования</th>
+                    <th>1д</th>
+                    <th>2д</th>
+                    <th>3д</th>
+                    <th>10д</th>
+                    <th>Дополнительные условия</th>
+                    <th>Варианты залога</th>
+                </tr>
+                <tr>
+                    <td>Стол 120+150см + 4 стула х-образных</td>
+                    <td>600</td>
+                    <td>1100</td>
+                    <td>1600</td>
+                    <td>5000</td>
+                    <td>Каждый дополнительный стул +50р/день</td>
+                    <td class="conditions">1) Документы + залог 2 тр<br>2) Залог 7 тр</td>
+                </tr>
+                <tr>
+                    <td>Стол 120+150см + 4 пластиковых стулья</td>
+                    <td>800</td>
+                    <td>1300</td>
+                    <td>1800</td>
+                    <td>5300</td>
+                    <td>Каждый дополнительный стул +100р/день</td>
+                    <td class="conditions">1) Документы + залог 2 тр<br>2) Залог 7 тр</td>
+                </tr>
+                <tr>
+                    <td>Стол 120+150 см + комплект 2 кресла шезлонг</td>
+                    <td>1000</td>
+                    <td>1800</td>
+                    <td>2500</td>
+                    <td>7400</td>
+                    <td>Дополнительные стулья от +50 до +200р/день/шт</td>
+                    <td class="conditions">1) Документы + залог 3 тр<br>2) Залог 10 тр</td>
+                </tr>
+                <tr>
+                    <td>Отдельно кресло / шезлонг</td>
+                    <td>300</td>
+                    <td>500</td>
+                    <td>700</td>
+                    <td>2100</td>
+                    <td>нет</td>
+                    <td class="conditions">1) Документы + залог 1 тр<br>2) Залог 3 тр</td>
+                </tr>
+                <tr>
+                    <td>Баллончик от медведя 225мл</td>
+                    <td>300</td>
+                    <td>400</td>
+                    <td>500</td>
+                    <td>1000</td>
+                    <td>нет</td>
+                    <td class="conditions">1) Документы + залог 1 тр<br>2) Залог 3 тр</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="camping">
+            <h2>⚡ Все для длительного кемпинга</h2>
+            <p>Оборудование для комфортного длительного отдыха на природе даже без доступа к электричеству:</p>
+
+            <table>
+                <tr>
+                    <th>Наименование оборудования</th>
+                    <th>Бренды</th>
+                    <th>Цена за сутки</th>
+                    <th>Варианты залога</th>
+                </tr>
+                <tr>
+                    <td>Автохолодильник</td>
+                    <td>Polar, Тонар</td>
+                    <td>укажите вашу цену</td>
+                    <td class="conditions">1) Документы + залог __ тр<br>2) Залог __ тр</td>
+                </tr>
+                <tr>
+                    <td>Переносная солнечная станция</td>
+                    <td>Liitokalla, Romoss</td>
+                    <td>укажите вашу цену</td>
+                    <td class="conditions">1) Документы + залог __ тр<br>2) Залог __ тр</td>
+                </tr>
+                <tr>
+                    <td>Портативная электростанция 500 Вт</td>
+                    <td>Liitokalla, Romoss</td>
+                    <td>укажите вашу цену</td>
+                    <td class="conditions">1) Документы + залог __ тр<br>2) Залог __ тр</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="conditions">
+            <h2>📋 Общие условия аренды</h2>
+
+            <div class="warning-box">
+                💡 Важная информация: <strong>скидок за количество дней аренды нет, наши цены уже минимальные</strong>. Стоимость аренды указана в таблицах соответственно количеству дней аренды.
+            </div>
+
+            <h3>Варианты залога для всех позиций:</h3>
+            <p>Для любого оборудования вы можете выбрать один из двух вариантов, размер залога указан в таблице цен для каждой категории оборудования:</p>
+            <ol>
+                <li>Вариант 1: Подписание договора аренды + оставление оригинала документа (паспорт или водительские права) + денежный залог</li>
+                <li>Вариант 2: Подписание договора аренды + повышенный денежный залог (без оставления документов)</li>
+            </ol>
+        </section>
+
+        <section id="location">
+            <h2>📍 Как нас найти</h2>
+
+            <div class="location">
+                г. Красноярск, ул. Телевизорная 1 стр. 37
+            </div>
+
+            <p style="text-align: center;">
+                📞 Телефон для связи и бронирования: <strong>8 (902) 927-55-01</strong><br>
+                ✈️ Наш Телеграм канал: <a href="https://t.me/krasrukzak1" target="_blank">https://t.me/krasrukzak1</a>
+            </p>
+
+            <!-- При желании сюда можно вставить код для встраивания Яндекс карты -->
+            <!--
+            <iframe src="скопируйте код из яндекс карт" width="100%" height="400" style="border-radius: 8px; margin-top: 1rem;" frameborder="0"></iframe>
+            -->
+        </section>
+    </main>
+
+    <footer>
+        <p>Аренда туристического и водного оборудования в Красноярске</p>
+        <p>Телефон: 89029275501 | <a href="https://t.me/krasrukzak1" target="_blank">Наш Телеграм канал</a></p>
+    </footer>
+
+</body>
+</html>
